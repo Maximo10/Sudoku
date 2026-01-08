@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/juego"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <!-- Información jugador / dificultad / temporizador -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <TextView
+            android:id="@+id/nom_jugador"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Jugador: -"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/nivel_dificultad"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Dificultad: -"
+            android:textSize="18sp"
+            android:textColor="#009208"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/temporizador"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="00:00"
+            android:textSize="18sp"
+            android:textColor="#327EBF"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <!-- Tablero -->
+    <GridLayout
+        android:id="@+id/tableBoard"
+        android:layout_width="match_parent"
+        android:layout_height="519dp"
+        android:alignmentMode="alignMargins"
+        android:columnCount="9"
+        android:rowCount="9"
+        android:useDefaultMargins="true" />
+
+    <!-- Botones de números 1-9 -->
+    <HorizontalScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <LinearLayout
+            android:id="@+id/numeros"
+            android:orientation="horizontal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+            <Button
+                android:id="@+id/btnNum1"
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:text="1"
+                android:background="@drawable/boton_numero"/>
+
+            <Button
+                android:id="@+id/btnNum2"
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:text="2"
+                android:background="@drawable/boton_numero"/>
+
+            <Button
+                android:id="@+id/btnNum3"
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:text="3"
+                android:background="@drawable/boton_numero"/>
+
+            <Button
+                android:id="@+id/btnNum4"
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:text="4"
+                android:background="@drawable/boton_numero"/>
+
+            <Button
+                android:id="@+id/btnNum5"
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:text="5"
+                android:background="@drawable/boton_numero"/>
+
+            <Button
+                android:id="@+id/btnNum6"
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:text="6"
+                android:background="@drawable/boton_numero"/>
+
+            <Button
+                android:id="@+id/btnNum7"
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:text="7"
+                android:background="@drawable/boton_numero"/>
+
+            <Button
+                android:id="@+id/btnNum8"
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:text="8"
+                android:background="@drawable/boton_numero"/>
+
+            <Button
+                android:id="@+id/btnNum9"
+                android:layout_width="60dp"
+                android:layout_height="match_parent"
+                android:text="9"
+                android:background="@drawable/boton_numero"/>
+        </LinearLayout>
+    </HorizontalScrollView>
+
+
+    <!-- Botones de acción -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/btnPista"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pista"
+            android:layout_marginEnd="10dp"
+            android:backgroundTint="#FFC400" />
+
+        <Button
+            android:id="@+id/btnRendirse"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rendirse"
+            android:layout_marginEnd="10dp"
+            android:backgroundTint="#F44336" />
+
+        <Button
+            android:id="@+id/btnComprobar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Comprobar"
+            android:backgroundTint="#59AD00" />
+    </LinearLayout>
+
+</LinearLayout>

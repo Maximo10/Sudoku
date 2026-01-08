@@ -1,0 +1,59 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <Button
+        android:id="@+id/btnvolver"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:layout_marginBottom="15dp"
+        android:backgroundTint="#FF9800"
+        android:text="Atrás" />
+
+    <!-- Botones de dificultad -->
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginBottom="16dp">
+
+        <Button
+            android:id="@+id/btnFacil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fácil"
+            android:background="@drawable/boton_verde"/>
+
+        <Button
+            android:id="@+id/btnNormal"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Normal"
+            android:background="@drawable/boton_naranja"
+            android:layout_marginStart="8dp" />
+
+        <Button
+            android:id="@+id/btnDificil"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Difícil"
+            android:background="@drawable/boton_rojo"
+            android:layout_marginStart="8dp" />
+
+
+    </LinearLayout>
+
+    <!-- TextView donde se mostrará el podio -->
+    <TextView
+        android:id="@+id/tvPodio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aquí aparecerá el podio"
+        android:textSize="16sp"
+        android:padding="8dp" />
+
+</LinearLayout>

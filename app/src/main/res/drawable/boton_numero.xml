@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Estado presionado -->
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#FFEB3B"/> <!-- amarillo claro al presionar -->
+            <corners android:radius="8dp"/>
+            <stroke android:width="2dp" android:color="#FBC02D"/>
+        </shape>
+    </item>
+
+    <!-- Estado normal -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#FFC107"/> <!-- color naranja de fondo -->
+            <corners android:radius="8dp"/>
+            <stroke android:width="2dp" android:color="#FFA000"/>
+        </shape>
+    </item>
+
+</selector>
